@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 160">
+<defs>
+<linearGradient id="hull" x2="0" y2="1"><stop stop-color="#e0edff"/><stop offset=".27" stop-color="white"/><stop offset=".5" stop-color="#fafcff"/><stop offset=".72" stop-color="#d8deff"/><stop offset="1" stop-color="#898cc6"/></linearGradient>
+<linearGradient id="trim" x2="0" y2="1"><stop stop-color="#ffcc83"/><stop offset=".4" stop-color="#ff8054"/><stop offset="1" stop-color="#d43853"/></linearGradient>
+<linearGradient id="blue" x2="0" y2="1"><stop stop-color="#aaaafa"/><stop offset=".5" stop-color="#5968c9"/><stop offset="1" stop-color="#312d73"/></linearGradient>
+<radialGradient id="glass" cx=".25" cy=".22" r=".92"><stop stop-color="#b8f7ff"/><stop offset=".23" stop-color="#61bff8"/><stop offset=".63" stop-color="#3763ca"/><stop offset="1" stop-color="#23214d"/></radialGradient>
+<linearGradient id="fire"><stop stop-color="#ff7349" stop-opacity="0"/><stop offset=".48" stop-color="#ff5841"/><stop offset=".78" stop-color="#ffc452"/><stop offset="1" stop-color="#fffad3"/></linearGradient>
+</defs>
+<path d="M119 62Q56 65 5 80q58 19 114 18" fill="url(#fire)"/><path d="M111 70Q65 75 51 80q28 8 60 10" fill="#fff4b4"/>
+<path d="M205 50Q169 10 113 10q25 18 28 52M205 110q-36 40-92 40 25-18 28-52" fill="url(#trim)"/>
+<path d="M139 22q21 6 37 17m-37 97q21-6 37-17" fill="none" stroke="#ffcc96" stroke-width="3"/>
+<path d="M136 56l-32 3v42l32 3" fill="url(#blue)"/><path d="M100 57h11v46h-11z" rx="5" fill="url(#hull)"/>
+<path d="M132 48Q245 7 327 80q-82 73-195 32Z" fill="url(#hull)"/>
+<path d="M146 44q-10 36 0 72l-17-5q-9-31 0-62Z" fill="url(#trim)"/>
+<path d="M262 43q39 10 65 37-26 26-65 37 19-37 0-74Z" fill="url(#trim)"/>
+<path d="M275 50q22 7 35 22-16-9-33-12Z" fill="#ffcb9b"/>
+<circle cx="220" cy="80" r="32" fill="url(#blue)"/><circle cx="220" cy="80" r="26" fill="#272950"/><circle cx="220" cy="80" r="23" fill="url(#glass)"/><path d="M205 76q4-10 15-11" fill="none" stroke="white" opacity=".84" stroke-width="4" stroke-linecap="round"/>
+<path d="M179 79q-21-11-64 2l59 5Z" fill="url(#trim)"/>
+<path d="M160 55v10m6-12v10m6-11v10" stroke="#8387bd" stroke-width="3" stroke-linecap="round"/>
+</svg>
